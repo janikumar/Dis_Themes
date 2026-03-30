@@ -2,7 +2,7 @@
  * @name Your Name Stairs Theme
  * @author janikumar
  * @description A beautiful Your Name (Kimi no Na wa) inspired theme with light blue variants.
- * @version 1.0
+ * @version 1.1
 */
 
 .visual-refresh .avatarDecoration_ec86aa {
@@ -548,7 +548,7 @@ textarea,
     background-image: linear-gradient(45deg,
             rgba(173, 216, 230, 0.4) 0%,
             rgba(0, 0, 0, 0.7) 80%),
-        url(../images/kimi-no-na-wa-stairs.jpg);
+        url(https://raw.githubusercontent.com/janikumar/Dis_Themes/refs/heads/main/images/kimi-no-na-wa-stairs.jpg);
     background-size: cover;
 }
 
@@ -1055,7 +1055,7 @@ textarea,
 #app-mount .searchBar__97492 {
     border-radius: 6px;
     color: white;
-    background-color: rgba(0, 0, 0, 0.12);
+    background-color: rgba(0, 0, 0, 0.4);
 }
 
 .search__97492 .DraftEditor-root .public-DraftEditorPlaceholder-root {
@@ -1235,7 +1235,7 @@ textarea,
     background-image: linear-gradient(45deg,
             rgba(135, 206, 235, 0.83) 0%,
             rgba(0, 0, 0, 0.76) 100%),
-        url(../images/kimi-no-na-wa-stairs.jpg);
+        url(https://raw.githubusercontent.com/janikumar/Dis_Themes/refs/heads/main/images/kimi-no-na-wa-stairs.jpg);
     background-size: cover;
     border-radius: 5px;
 }
@@ -1358,7 +1358,7 @@ textarea,
 
 .root_b9fccc {
     border-radius: 12px;
-    background: url(../images/kimi-no-na-wa-stairs.jpg) 10% / cover;
+    background: url(https://raw.githubusercontent.com/janikumar/Dis_Themes/refs/heads/main/images/kimi-no-na-wa-stairs.jpg) 10% / cover;
 }
 
 
@@ -4728,7 +4728,7 @@ textarea,
 }
 
 .visual-refresh .chatContent_f75fb0 {
-    background: none;
+    background: transparent !important;
 }
 
 .formTitle__991a0 {
